@@ -27,6 +27,9 @@ public class ApiEndpoint {
     @Column(columnDefinition = "text")
     private String trace;
 
+    @Column(columnDefinition = "text")
+    private String explanation;        // plain-English summary of the trace, written once
+
     protected ApiEndpoint() {}
 
     public ApiEndpoint(Long analysisRunId, Long classId, String httpMethod, String path,
@@ -50,4 +53,6 @@ public class ApiEndpoint {
     public String getMethodSignature() { return methodSignature; }
     public Integer getStartLine() { return startLine; }
     public String getTrace() { return trace; }
+    public String getExplanation() { return explanation; }
+    public void setExplanation(String explanation) { this.explanation = explanation; }
 }
