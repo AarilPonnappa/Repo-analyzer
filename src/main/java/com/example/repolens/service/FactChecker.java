@@ -14,7 +14,6 @@ import java.util.regex.Pattern;
  * The text is split into sentences. A sentence is removed if it mentions
  *  - a class, method or file name that doesn't exist in the repo, or
  *  - a number that isn't one of the facts Gemini was given, or any percentage (the facts contain none).
- *
  * It can't check the meaning of a sentence, but every name and number that reaches the reader is real.
  */
 public final class FactChecker {
